@@ -1,0 +1,6 @@
+{
+  "name": "GM University Smart Campus",
+  "description": "AI Tool Ecosystem for Smart Campus Management — Introduction to AI (UG26AI1101), GM University, Davangere, Karnataka",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
